@@ -1,6 +1,6 @@
-# Diamond Finder Memory — updated 2026-11-09
+# Diamond Finder Memory — updated 2026-11-16
 
-## Price Baselines (62 entries)
+## Price Baselines (65 entries)
 
 ### alexanderbeachhotelandspa|2026-11
 **Realistic:** ~€264.32/night &nbsp; **Updated:** 2026-11-09 &nbsp; **Samples:** 1
@@ -242,6 +242,11 @@ _Source: Booking.com (apidojo) live 2026-07-19_
 Verified Rila Hotel Borovets, 4-star for Nov 27-30, 2026: €133.52/night (€400.55 total, 3 nights), review 9.0. Price corrected from the Stage-1 estimate.
 _Source: Booking.com (apidojo) live 2026-10-19_
 
+### saintgeorgepalace|2026-12
+**Realistic:** ~€76.5/night &nbsp; **Updated:** 2026-11-16 &nbsp; **Samples:** 1
+Verified Saint George Palace Aparthotel, 4-star for Dec 3-6, 2026: €76.5/night (€229.51 total, 3 nights), review 8.7. Price matches the Stage-1 estimate.
+_Source: Booking.com (apidojo) live 2026-11-16_
+
 ### saintivanrilskisparesort|2026-11
 **Realistic:** ~€161.15/night &nbsp; **Updated:** 2026-10-15 &nbsp; **Samples:** 1
 Verified SPA Resort St Ivan Rilski - Halfboard & All Inclusive, 4-star for Nov 13-16, 2026: €161.15/night (€483.44 total, 3 nights), review 9.8. Price corrected from the Stage-1 estimate.
@@ -277,6 +282,11 @@ _Source: Booking.com (apidojo) live 2026-08-28_
 Verified Santé SPA Hotel, 5-star for Sep 25-28, 2026: €297.7/night (€893.09 total, 3 nights), review 9.3. Price matches the Stage-1 estimate.
 _Source: Booking.com (apidojo) live 2026-08-22_
 
+### santspahotel|2026-11
+**Realistic:** ~€336.87/night &nbsp; **Updated:** 2026-11-16 &nbsp; **Samples:** 1
+Verified Santé SPA Hotel, 5-star for Nov 24-27, 2026: €336.87/night (€1010.61 total, 3 nights), review 9.3. Price corrected from the Stage-1 estimate.
+_Source: Booking.com (apidojo) live 2026-11-16_
+
 ### sealifefamilyresorthotel|2026-09
 **Realistic:** ~€221.96/night &nbsp; **Updated:** 2026-08-28 &nbsp; **Samples:** 1
 Verified Sealife Family Resort Hotel, 5-star for Sep 21-28, 2026: €221.96/night (€1553.74 total, 7 nights), review 9.2. Price corrected from the Stage-1 estimate.
@@ -291,6 +301,11 @@ _Source: Booking.com (apidojo) live 2026-10-10_
 **Realistic:** ~€226.44/night &nbsp; **Updated:** 2026-11-02 &nbsp; **Samples:** 1
 Verified Sofitel Istanbul Taksim, 5-star for Nov 24-29, 2026: €226.44/night (€1132.2 total, 5 nights), review 8.2. Price corrected from the Stage-1 estimate.
 _Source: Booking.com (apidojo) live 2026-11-02_
+
+### spahotelhissar|2026-12
+**Realistic:** ~€114.68/night &nbsp; **Updated:** 2026-11-16 &nbsp; **Samples:** 1
+Verified Hissar Spa Hotel, 4-star for Dec 1-4, 2026: €114.68/night (€344.04 total, 3 nights), review 8.3. Price corrected from the Stage-1 estimate.
+_Source: Booking.com (apidojo) live 2026-11-16_
 
 ### spahotelinfinitypark|2026-09
 **Realistic:** ~€285.0/night &nbsp; **Updated:** 2026-09-10 &nbsp; **Samples:** 1
@@ -308,12 +323,16 @@ Verified SPA Resort St Ivan Rilski - Halfboard & All Inclusive, 4-star for Sep 1
 _Source: Booking.com (apidojo) live 2026-08-22_
 
 ### themethotel|2026-11
-**Realistic:** ~€227.54/night &nbsp; **Updated:** 2026-10-15 &nbsp; **Samples:** 1
-Verified The Met Hotel Thessaloniki, a Member of Design Hotels, 5-star for Nov 5-8, 2026: €227.54/night (€682.62 total, 3 nights), review 8.7. Price corrected from the Stage-1 estimate.
-_Source: Booking.com (apidojo) live 2026-10-15_
+**Realistic:** ~€206.25/night &nbsp; **Updated:** 2026-11-16 &nbsp; **Samples:** 2
+Verified The Met Hotel Thessaloniki, a Member of Design Hotels, 5-star for Nov 27-29, 2026: €184.95/night (€369.89 total, 2 nights), review 8.7. Price matches the Stage-1 estimate.
+_Source: Booking.com (apidojo) live 2026-11-16_
 
 ## Outcome Ledger (200 entries)
 
+- · 2026-11-16 | Velingrad | Nov 24-27, 2026 | skip score=89->75 claimed=€128 actual=€336.87 — An effortless 75-minute drive pairs with top-tier 5-star thermal facilities including dedicated…
+- · 2026-11-16 | Bansko | Dec 3-6, 2026 | skip score=67->75 claimed=€100 actual=€76.5 — The spacious apartment setup and heated indoor pool offer comfortable low-friction family downtime,…
+- · 2026-11-16 | Thessaloniki | Nov 27-29, 2026 | skip score=60->58 claimed=€168 actual=€184.95 — A stylish 5-star base with an indoor pool, but a 3.5-hour drive plus international border crossing…
+- · 2026-11-16 | Hisarya | Dec 1-4, 2026 | skip score=74->76 claimed=€85 actual=€114.68 — A stress-free 45-minute drive unlocks reliable thermal mineral pools and a dedicated warm kids'…
 - 🔒 2026-11-09 | Alexandroupoli, Alexander Beach Hotel & Spa | Nov 20-23, 2026 | blocked claimed=€55 actual=€264.32 — live price €264.32 is 4.8× FIND's €55 estimate — likely a wrong room or listing match
 - 💎 2026-11-09 | Velingrad, Park Hotel & SPA Vella Hills | Nov 18-20, 2026 | diamond score=88->100 claimed=€92 actual=€78.29 — An effortless 80-minute drive unlocks reliable, weather-proof family utility with hot thermal…
 - · 2026-11-09 | Pamporovo, Orlovetz Hotel | Dec 11-14, 2026 | skip score=71->81 claimed=€107 actual=€124 — A quick 80-minute mountain drive offers comfortable 5-star spa downtime with a large heated indoor…
@@ -360,8 +379,4 @@ _Source: Booking.com (apidojo) live 2026-10-15_
 - 👍 2026-10-01 | Pamporovo Winter Prep | Dec 11-14, 2026 | good score=68->78 claimed=€82 actual=€128 — A straightforward drive to a local mountain resort provides a fun, low-friction introduction to…
 - · 2026-10-01 | Istanbul Cultural Long Stay | Oct 24-29, 2026 | skip score=52->39 claimed=€95 actual=€272.63 — A chaotic, culturally intense city and a long 4.5-hour drive offer very low relaxation value for a…
 - 👍 2026-09-28 | Velingrad, Bulgaria | Oct 13-16, 2026 | good score=88->100 claimed=€195.1 actual=€195.1 — A completely frictionless 1.5-hour drive delivers outstanding, guaranteed family utility through…
-- 💎 2026-09-28 | Bansko, Bulgaria | Nov 6-9, 2026 | diamond score=85->100 claimed=€132.95 actual=€132.95 — An easy 2.5-hour drive to a highly-rated 5-star mountain resort offers fantastic indoor toddler…
-- 👍 2026-09-28 | Valencia, Spain | Oct 15-22, 2026 | good score=78->83 claimed=€125 actual=€74.81 — Direct flights from Plovdiv keep transit friction manageable, while the city offers world-class…
-- 👍 2026-09-28 | Velingrad, Bulgaria | Oct 9-12, 2026 | good score=75->89 claimed=€117.91 actual=€117.91 — This highly accessible 4-star spa hotel provides excellent heated pools and a kids' club just 1.5…
-- 👍 2026-09-25 | Arte Spa & Park Hotel, Velingrad | 2026-10-13 to 2026-10-16 | good score=88->91 claimed=€195 actual=€195.1 — A frictionless 1.5-hour drive unlocks guaranteed, weather-proof family utility with Velingrad's…
 _... and 150 earlier entries_

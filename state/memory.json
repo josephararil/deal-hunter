@@ -829,12 +829,18 @@
           "price": 227.54,
           "date": "2026-10-15",
           "source": "Booking.com (apidojo) live 2026-10-15"
+        },
+        {
+          "price": 184.95,
+          "date": "2026-11-16",
+          "source": "Booking.com (apidojo) live 2026-11-16"
         }
       ],
-      "realistic_price_eur": 227.54,
-      "note": "Verified The Met Hotel Thessaloniki, a Member of Design Hotels, 5-star for Nov 5-8, 2026: €227.54/night (€682.62 total, 3 nights), review 8.7. Price corrected from the Stage-1 estimate.",
-      "source": "Booking.com (apidojo) live 2026-10-15",
-      "updated": "2026-10-15"
+      "realistic_price_eur": 206.25,
+      "note": "Verified The Met Hotel Thessaloniki, a Member of Design Hotels, 5-star for Nov 27-29, 2026: €184.95/night (€369.89 total, 2 nights), review 8.7. Price matches the Stage-1 estimate.",
+      "source": "Booking.com (apidojo) live 2026-11-16",
+      "updated": "2026-11-16",
+      "booking_name": "The Met Hotel Thessaloniki, a Member of Design Hotels"
     },
     "amirahotel|2026-12": {
       "samples": [
@@ -1003,61 +1009,51 @@
       "source": "Booking.com (apidojo) live 2026-11-09",
       "updated": "2026-11-09",
       "booking_name": "Novotel Istanbul Bosphorus Hotel"
+    },
+    "santspahotel|2026-11": {
+      "samples": [
+        {
+          "price": 336.87,
+          "date": "2026-11-16",
+          "source": "Booking.com (apidojo) live 2026-11-16"
+        }
+      ],
+      "realistic_price_eur": 336.87,
+      "note": "Verified Santé SPA Hotel, 5-star for Nov 24-27, 2026: €336.87/night (€1010.61 total, 3 nights), review 9.3. Price corrected from the Stage-1 estimate.",
+      "source": "Booking.com (apidojo) live 2026-11-16",
+      "updated": "2026-11-16",
+      "booking_name": "Santé SPA Hotel"
+    },
+    "saintgeorgepalace|2026-12": {
+      "samples": [
+        {
+          "price": 76.5,
+          "date": "2026-11-16",
+          "source": "Booking.com (apidojo) live 2026-11-16"
+        }
+      ],
+      "realistic_price_eur": 76.5,
+      "note": "Verified Saint George Palace Aparthotel, 4-star for Dec 3-6, 2026: €76.5/night (€229.51 total, 3 nights), review 8.7. Price matches the Stage-1 estimate.",
+      "source": "Booking.com (apidojo) live 2026-11-16",
+      "updated": "2026-11-16",
+      "booking_name": "Saint George Palace Aparthotel"
+    },
+    "spahotelhissar|2026-12": {
+      "samples": [
+        {
+          "price": 114.68,
+          "date": "2026-11-16",
+          "source": "Booking.com (apidojo) live 2026-11-16"
+        }
+      ],
+      "realistic_price_eur": 114.68,
+      "note": "Verified Hissar Spa Hotel, 4-star for Dec 1-4, 2026: €114.68/night (€344.04 total, 3 nights), review 8.3. Price corrected from the Stage-1 estimate.",
+      "source": "Booking.com (apidojo) live 2026-11-16",
+      "updated": "2026-11-16",
+      "booking_name": "Hissar Spa Hotel"
     }
   },
   "ledger": [
-    {
-      "date": "2026-07-06",
-      "destination": "Nessebar",
-      "window": "2026-09-02 - 2026-09-07",
-      "type": "hotel",
-      "claimed_price": 120,
-      "verdict": "kill",
-      "actual_price": null,
-      "llm_score": null,
-      "final_score": null,
-      "source": "",
-      "note": ""
-    },
-    {
-      "date": "2026-07-06",
-      "destination": "Thassos Island",
-      "window": "2026-09-06 - 2026-09-11",
-      "type": "hotel",
-      "claimed_price": 140,
-      "verdict": "skip",
-      "actual_price": 218,
-      "llm_score": 83,
-      "final_score": 37,
-      "source": "Official Hotel Booking Engine 2026-07-06",
-      "note": "A manageable drive and short ferry ride unlock top-tier beach utility with a private shallow sandy bay and kids' club, offering a premium, low-friction Aegean escape in early September."
-    },
-    {
-      "date": "2026-07-07",
-      "destination": "Thassos Island Beach Break",
-      "window": "2026-07-08 to 2026-07-15",
-      "type": "hotel",
-      "claimed_price": 66,
-      "verdict": "diamond",
-      "actual_price": 65,
-      "llm_score": 81,
-      "final_score": 99,
-      "source": "Go-Thassos direct availability search 2026-07-07",
-      "note": "A manageable 3.5-hour drive and short ferry ride from Plovdiv yield excellent summer beach utility, though the lack of an on-site pool slightly limits immediate toddler entertainment."
-    },
-    {
-      "date": "2026-07-07",
-      "destination": "Velingrad Thermal Escape",
-      "window": "2026-07-14 to 2026-07-17",
-      "type": "hotel",
-      "claimed_price": 102,
-      "verdict": "diamond",
-      "actual_price": 70,
-      "llm_score": 85,
-      "final_score": 100,
-      "source": "Official hotel offer site (profi tours) valid 26.05.2026 - 16.07.2026",
-      "note": "An ultra-short 1.5-hour drive from Plovdiv delivers a zero-friction, high-utility 3-night getaway with fantastic on-site thermal pools perfect for a 4-year-old."
-    },
     {
       "date": "2026-07-07",
       "destination": "Rome City Break",
@@ -3605,6 +3601,58 @@
       "final_score": 61,
       "source": "Booking.com (apidojo) live 2026-11-09",
       "note": "Galataport's flat waterfront promenade and an indoor pool offer good city ease, but a 4.5+ hour drive and border crossing create significant friction for a 4-year-old."
+    },
+    {
+      "date": "2026-11-16",
+      "destination": "Velingrad",
+      "window": "Nov 24-27, 2026",
+      "type": "hotel",
+      "claimed_price": 128,
+      "verdict": "skip",
+      "actual_price": 336.87,
+      "llm_score": 89,
+      "final_score": 75,
+      "source": "Booking.com (apidojo) live 2026-11-16",
+      "note": "An effortless 75-minute drive pairs with top-tier 5-star thermal facilities including dedicated indoor children's mineral pools, delivering exceptional comfort and relaxation for parents and toddler…"
+    },
+    {
+      "date": "2026-11-16",
+      "destination": "Bansko",
+      "window": "Dec 3-6, 2026",
+      "type": "hotel",
+      "claimed_price": 100,
+      "verdict": "skip",
+      "actual_price": 76.5,
+      "llm_score": 67,
+      "final_score": 75,
+      "source": "Booking.com (apidojo) live 2026-11-16",
+      "note": "The spacious apartment setup and heated indoor pool offer comfortable low-friction family downtime, though pre-season Bansko provides limited outdoor engagement for a 4-year-old."
+    },
+    {
+      "date": "2026-11-16",
+      "destination": "Thessaloniki",
+      "window": "Nov 27-29, 2026",
+      "type": "hotel",
+      "claimed_price": 168,
+      "verdict": "skip",
+      "actual_price": 184.95,
+      "llm_score": 60,
+      "final_score": 58,
+      "source": "Booking.com (apidojo) live 2026-11-16",
+      "note": "A stylish 5-star base with an indoor pool, but a 3.5-hour drive plus international border crossing makes a 2-night city itinerary rushed and tiring with a 4-year-old."
+    },
+    {
+      "date": "2026-11-16",
+      "destination": "Hisarya",
+      "window": "Dec 1-4, 2026",
+      "type": "hotel",
+      "claimed_price": 85,
+      "verdict": "skip",
+      "actual_price": 114.68,
+      "llm_score": 74,
+      "final_score": 76,
+      "source": "Booking.com (apidojo) live 2026-11-16",
+      "note": "A stress-free 45-minute drive unlocks reliable thermal mineral pools and a dedicated warm kids' splash pool in an easygoing parkland setting."
     }
   ],
   "spain_dest": {

@@ -5,7 +5,7 @@
     "2026-08": 8,
     "2026-09": 10,
     "2026-10": 9,
-    "2026-11": 2
+    "2026-11": 3
   },
   "degraded_count": {
     "2026-08": 1
@@ -180,9 +180,9 @@
       "name": "Hotel Perelik"
     },
     "eeehhlmottt": {
-      "date": "2026-10-15",
+      "date": "2026-11-16",
       "tier": "skip",
-      "price_eur": 227.54,
+      "price_eur": 184.95,
       "name": "The Met Hotel"
     },
     "abceehllorstu": {
@@ -280,6 +280,24 @@
       "tier": "skip",
       "price_eur": 172.05,
       "name": "Novotel Istanbul Bosphorus"
+    },
+    "aaehhiloprssst": {
+      "date": "2026-11-16",
+      "tier": "skip",
+      "price_eur": 114.68,
+      "name": "Spa Hotel Hissar"
+    },
+    "aaehlnopsstt": {
+      "date": "2026-11-16",
+      "tier": "skip",
+      "price_eur": 336.87,
+      "name": "Santé SPA Hotel"
+    },
+    "aaaceeeggilnoprst": {
+      "date": "2026-11-16",
+      "tier": "skip",
+      "price_eur": 76.5,
+      "name": "Saint George Palace"
     }
   }
 }

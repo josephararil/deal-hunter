@@ -5144,6 +5144,146 @@
       ],
       "baseline_note": "",
       "child_price_caveat": true
+    },
+    {
+      "date": "2026-11-16",
+      "deal_id": 4,
+      "destination": "Hisarya",
+      "type": "hotel",
+      "window": "Dec 1-4, 2026",
+      "tier": "skip",
+      "llm_score": 74,
+      "price_adj": -1,
+      "transit_adj": 3,
+      "final_score": 76,
+      "flight_cost_eur_total": null,
+      "ground_transport_eur": null,
+      "effective_ppn": null,
+      "confidence": "high",
+      "summary": "Verified Hissar Spa Hotel, 4-star for Dec 1-4, 2026: €114.68/night (€344.04 total, 3 nights), review 8.3. Price corrected from the Stage-1 estimate.",
+      "about": "Hissar Spa Hotel is an established 4-star balneology and wellness resort rated 8.3, set in a spacious green park in historic Hisarya. It provides extensive indoor mineral pools, including a warm shallow children's pool, family relaxation areas, and direct access to flat, tranquil park paths filled with Roman ruins. It serves as a dependable, highly accessible wellness getaway specifically catering to Bulgarian family weekenders.",
+      "value_case": "At €115/night, pricing is roughly average for this property's midweek winter schedule (~€110-€125), so while it is fairly priced for comfortable thermal facilities, it is an everyday rate rather than a rare markdown.",
+      "why": "A stress-free 45-minute drive unlocks reliable thermal mineral pools and a dedicated warm kids' splash pool in an easygoing parkland setting.",
+      "red_flags": "Parts of the complex are older and show wear compared to modern 5-star peers; request a renovated wing room.",
+      "grounding": "Booking.com (apidojo) /properties/v2/list for 2026-12-01–2026-12-04, currency=EUR, adults=2, children=[4]. Property class: 4-star. Review score: 8.3. Live rate: €114.68/night (€344.04 total).",
+      "how_to_book": "Book at https://www.booking.com/searchresults.html?ss=Hissar+Spa+Hotel&checkin=2026-12-01&checkout=2026-12-04&group_adults=2&group_children=1&age=4",
+      "options": [
+        {
+          "dates": "Dec 1-4, 2026",
+          "nights": 3,
+          "price_per_night_eur": 114.68,
+          "total_eur": 344.04,
+          "source": "Booking.com (apidojo) live 2026-11-16",
+          "booking_url": "https://www.booking.com/searchresults.html?ss=Hissar+Spa+Hotel&checkin=2026-12-01&checkout=2026-12-04&group_adults=2&group_children=1&age=4"
+        }
+      ],
+      "baseline_note": "",
+      "child_price_caveat": true
+    },
+    {
+      "date": "2026-11-16",
+      "deal_id": 1,
+      "destination": "Velingrad",
+      "type": "hotel",
+      "window": "Nov 24-27, 2026",
+      "tier": "skip",
+      "llm_score": 89,
+      "price_adj": -17,
+      "transit_adj": 3,
+      "final_score": 75,
+      "flight_cost_eur_total": null,
+      "ground_transport_eur": null,
+      "effective_ppn": null,
+      "confidence": "high",
+      "summary": "Verified Santé SPA Hotel, 5-star for Nov 24-27, 2026: €336.87/night (€1010.61 total, 3 nights), review 9.3. Price corrected from the Stage-1 estimate.",
+      "about": "Santé SPA Hotel is one of Velingrad's newest premier 5-star wellness resorts, rated 9.3, known for its extensive medical and thermal spa infrastructure. The property features large indoor heated mineral pools, a dedicated warm shallow kids' pool, and an indoor playroom. It is positioned near pine forests and peaceful parks, making it easy to alternate between family pool time and easy stroller walks in Bulgaria's premier spa capital.",
+      "value_case": "At ~€337/night, the live rate is noticeably higher than typical midweek pricing of €230-€260/night, likely reflecting premium board or room categorization rather than a discount. While it delivers flagship family utility, you are paying top dollar rather than securing a bargain.",
+      "why": "An effortless 75-minute drive pairs with top-tier 5-star thermal facilities including dedicated indoor children's mineral pools, delivering exceptional comfort and relaxation for parents and toddler alike.",
+      "red_flags": "Grounded rate is substantially higher than typical midweek baseline rates, so verify whether full board or a suite is included before booking.",
+      "grounding": "Booking.com (apidojo) /properties/v2/list for 2026-11-24–2026-11-27, currency=EUR, adults=2, children=[4]. Property class: 5-star. Review score: 9.3. Live rate: €336.87/night (€1010.61 total).",
+      "how_to_book": "Book at https://www.booking.com/searchresults.html?ss=Sant%C3%A9+SPA+Hotel&checkin=2026-11-24&checkout=2026-11-27&group_adults=2&group_children=1&age=4",
+      "options": [
+        {
+          "dates": "Nov 24-27, 2026",
+          "nights": 3,
+          "price_per_night_eur": 336.87,
+          "total_eur": 1010.61,
+          "source": "Booking.com (apidojo) live 2026-11-16",
+          "booking_url": "https://www.booking.com/searchresults.html?ss=Sant%C3%A9+SPA+Hotel&checkin=2026-11-24&checkout=2026-11-27&group_adults=2&group_children=1&age=4"
+        }
+      ],
+      "baseline_note": "",
+      "child_price_caveat": true
+    },
+    {
+      "date": "2026-11-16",
+      "deal_id": 2,
+      "destination": "Bansko",
+      "type": "hotel",
+      "window": "Dec 3-6, 2026",
+      "tier": "skip",
+      "llm_score": 67,
+      "price_adj": 5,
+      "transit_adj": 3,
+      "final_score": 75,
+      "flight_cost_eur_total": null,
+      "ground_transport_eur": null,
+      "effective_ppn": null,
+      "confidence": "high",
+      "summary": "Verified Saint George Palace Aparthotel, 4-star for Dec 3-6, 2026: €76.5/night (€229.51 total, 3 nights), review 8.7. Price matches the Stage-1 estimate.",
+      "about": "Saint George Palace is a well-rated (8.7) 4-star aparthotel situated in the foothills of the Pirin Mountains above Bansko. It offers spacious one- and two-bedroom apartments with kitchenettes, ideal for managing toddler meal schedules, alongside a large heated indoor pool and sauna facilities. In early December before the ski lifts open, the town is in a quiet transitional state, making the stay primarily an apartment-and-pool mountain retreat.",
+      "value_case": "At €76.50/night, this is a modest pre-season saving against standard shoulder rates of ~€85-€95, and well under peak winter ski rates of €150+. It provides very affordable square footage and pool access for a self-catered long weekend.",
+      "why": "The spacious apartment setup and heated indoor pool offer comfortable low-friction family downtime, though pre-season Bansko provides limited outdoor engagement for a 4-year-old.",
+      "red_flags": "Early December is before the ski season begins, so many resort amenities and town restaurants may still be closed or preparing for winter opening.",
+      "grounding": "Booking.com (apidojo) /properties/v2/list for 2026-12-03–2026-12-06, currency=EUR, adults=2, children=[4]. Property class: 4-star. Review score: 8.7. Live rate: €76.5/night (€229.51 total).",
+      "how_to_book": "Book at https://www.booking.com/searchresults.html?ss=Saint+George+Palace+Aparthotel&checkin=2026-12-03&checkout=2026-12-06&group_adults=2&group_children=1&age=4",
+      "options": [
+        {
+          "dates": "Dec 3-6, 2026",
+          "nights": 3,
+          "price_per_night_eur": 76.5,
+          "total_eur": 229.51,
+          "source": "Booking.com (apidojo) live 2026-11-16",
+          "booking_url": "https://www.booking.com/searchresults.html?ss=Saint+George+Palace+Aparthotel&checkin=2026-12-03&checkout=2026-12-06&group_adults=2&group_children=1&age=4"
+        }
+      ],
+      "baseline_note": "",
+      "child_price_caveat": true
+    },
+    {
+      "date": "2026-11-16",
+      "deal_id": 3,
+      "destination": "Thessaloniki",
+      "type": "hotel",
+      "window": "Nov 27-29, 2026",
+      "tier": "skip",
+      "llm_score": 60,
+      "price_adj": 1,
+      "transit_adj": -3,
+      "final_score": 58,
+      "flight_cost_eur_total": null,
+      "ground_transport_eur": null,
+      "effective_ppn": null,
+      "confidence": "high",
+      "summary": "Verified The Met Hotel Thessaloniki, a Member of Design Hotels, 5-star for Nov 27-29, 2026: €184.95/night (€369.89 total, 2 nights), review 8.7. Price matches the Stage-1 estimate.",
+      "about": "The Met Hotel is a 5-star Design Hotels property rated 8.7, located in Thessaloniki's revitalized western port district. It features sleek contemporary rooms, high-end dining, and an indoor subterranean hydrotherapy pool and wellness center. While Thessaloniki's wide seafront promenade is great for strollers, the hotel sits in a slightly gritty commercial harbor area requiring a short drive or shuttle into the historic center.",
+      "value_case": "At ~€185/night, the rate is in line with standard late-autumn rates (€180-€200) for high-end Greek urban design hotels. It is a fair price for 5-star city luxury, but offers no substantial discount.",
+      "why": "A stylish 5-star base with an indoor pool, but a 3.5-hour drive plus international border crossing makes a 2-night city itinerary rushed and tiring with a 4-year-old.",
+      "red_flags": "Spa and indoor pool facilities at Design Hotels frequently enforce strict adult-only hours or age minimums that may exclude a 4-year-old; check pool age policies.",
+      "grounding": "Booking.com (apidojo) /properties/v2/list for 2026-11-27–2026-11-29, currency=EUR, adults=2, children=[4]. Property class: 5-star. Review score: 8.7. Live rate: €184.95/night (€369.89 total).",
+      "how_to_book": "Book at https://www.booking.com/searchresults.html?ss=The+Met+Hotel+Thessaloniki%2C+a+Member+of+Design+Hotels&checkin=2026-11-27&checkout=2026-11-29&group_adults=2&group_children=1&age=4",
+      "options": [
+        {
+          "dates": "Nov 27-29, 2026",
+          "nights": 2,
+          "price_per_night_eur": 184.95,
+          "total_eur": 369.89,
+          "source": "Booking.com (apidojo) live 2026-11-16",
+          "booking_url": "https://www.booking.com/searchresults.html?ss=The+Met+Hotel+Thessaloniki%2C+a+Member+of+Design+Hotels&checkin=2026-11-27&checkout=2026-11-29&group_adults=2&group_children=1&age=4"
+        }
+      ],
+      "baseline_note": "Typically ~€227.54/night here — this is 19% under.",
+      "child_price_caveat": true
     }
   ]
 }

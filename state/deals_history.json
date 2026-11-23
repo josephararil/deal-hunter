@@ -5284,6 +5284,111 @@
       ],
       "baseline_note": "Typically ~€227.54/night here — this is 19% under.",
       "child_price_caveat": true
+    },
+    {
+      "date": "2026-11-23",
+      "deal_id": 2,
+      "destination": "Velingrad, Bulgaria",
+      "type": "hotel",
+      "window": "Dec 06-09, 2026",
+      "tier": "skip",
+      "llm_score": 88,
+      "price_adj": 12,
+      "transit_adj": 3,
+      "final_score": 100,
+      "flight_cost_eur_total": null,
+      "ground_transport_eur": null,
+      "effective_ppn": null,
+      "confidence": "high",
+      "summary": "Verified Maxi Park Hotel & Spa, 5-star for Dec 6-9, 2026: €125.23/night (€375.69 total, 3 nights), review 9.4. Price matches the Stage-1 estimate.",
+      "about": "Maxi Park Hotel & Spa is a full-featured 5-star thermal resort (rated 9.4) surrounded by a pine park in Bulgaria's premier spa capital. It offers extensive indoor mineral water pools, a dedicated heated children's splash pool, and indoor play spaces tailored to younger kids. A 4-year-old has ample space to swim and play comfortably indoors while adults enjoy comprehensive thermal spa facilities.",
+      "value_case": "At €125/night including breakfast and full thermal access, this is a distinct bargain compared to typical winter rates of €160-€190 and substantially cheaper than peer luxury resorts in Velingrad.",
+      "why": "Top-tier thermal spa facilities, dedicated warm kids pools, and an effortless 75-minute drive make this an exceptionally high-utility winter family getaway.",
+      "red_flags": "Thermal pools can get busy on weekends, although this early December date window avoids the holiday peak.",
+      "grounding": "Booking.com (apidojo) /properties/v2/list for 2026-12-06–2026-12-09, currency=EUR, adults=2, children=[4]. Property class: 5-star. Review score: 9.4. Live rate: €125.23/night (€375.69 total).",
+      "how_to_book": "Book at https://www.booking.com/searchresults.html?ss=Maxi+Park+Hotel+%26+Spa&checkin=2026-12-06&checkout=2026-12-09&group_adults=2&group_children=1&age=4",
+      "options": [
+        {
+          "dates": "Dec 6-9, 2026",
+          "nights": 3,
+          "price_per_night_eur": 125.23,
+          "total_eur": 375.69,
+          "source": "Booking.com (apidojo) live 2026-11-23",
+          "booking_url": "https://www.booking.com/searchresults.html?ss=Maxi+Park+Hotel+%26+Spa&checkin=2026-12-06&checkout=2026-12-09&group_adults=2&group_children=1&age=4"
+        }
+      ],
+      "baseline_note": "",
+      "child_price_caveat": true
+    },
+    {
+      "date": "2026-11-23",
+      "deal_id": 3,
+      "destination": "Pamporovo, Bulgaria",
+      "type": "hotel",
+      "window": "Dec 11-14, 2026",
+      "tier": "skip",
+      "llm_score": 58,
+      "price_adj": 7,
+      "transit_adj": 3,
+      "final_score": 68,
+      "flight_cost_eur_total": null,
+      "ground_transport_eur": null,
+      "effective_ppn": null,
+      "confidence": "high",
+      "summary": "Verified MPM Family Hotel Merryan, 3-star for Dec 11-14, 2026: €81.3/night (€243.89 total, 3 nights), review 8.8. Price matches the Stage-1 estimate.",
+      "about": "MPM Hotel Merryan is a cozy 3-star alpine-style hotel (rated 8.8) in the center of Pamporovo. It features traditional timber furnishings, an on-site restaurant, and a compact wellness corner with a sauna, steam bath, and hot tub, but no full swimming pool. A family can enjoy fresh mountain air and scenic forest walks, but indoor options for an active preschooler are limited.",
+      "value_case": "At €81/night, the rate is modest and fair, reflecting a modest saving against the standard early-winter rate of around €95/night.",
+      "why": "A quick 90-minute drive provides easy mountain air, but the lack of an indoor swimming pool sharply restricts entertainment for a 4-year-old in December.",
+      "red_flags": "No full indoor swimming pool means rainy or freezing days leave very few active indoor recreation options for a toddler.",
+      "grounding": "Booking.com (apidojo) /properties/v2/list for 2026-12-11–2026-12-14, currency=EUR, adults=2, children=[4]. Property class: 3-star. Review score: 8.8. Live rate: €81.3/night (€243.89 total).",
+      "how_to_book": "Book at https://www.booking.com/searchresults.html?ss=MPM+Family+Hotel+Merryan&checkin=2026-12-11&checkout=2026-12-14&group_adults=2&group_children=1&age=4",
+      "options": [
+        {
+          "dates": "Dec 11-14, 2026",
+          "nights": 3,
+          "price_per_night_eur": 81.3,
+          "total_eur": 243.89,
+          "source": "Booking.com (apidojo) live 2026-11-23",
+          "booking_url": "https://www.booking.com/searchresults.html?ss=MPM+Family+Hotel+Merryan&checkin=2026-12-11&checkout=2026-12-14&group_adults=2&group_children=1&age=4"
+        }
+      ],
+      "baseline_note": "",
+      "child_price_caveat": true
+    },
+    {
+      "date": "2026-11-23",
+      "deal_id": 4,
+      "destination": "Bratislava, Slovakia",
+      "type": "hotel",
+      "window": "Dec 18-21, 2026",
+      "tier": "skip",
+      "llm_score": 53,
+      "price_adj": -37,
+      "transit_adj": 3,
+      "final_score": 19,
+      "flight_cost_eur_total": 360,
+      "ground_transport_eur": 60,
+      "effective_ppn": 295.0,
+      "confidence": "high",
+      "summary": "I verified LOFT Hotel Bratislava for Dec 18–21, 2026; live rates start at €155/night (€465 total for 3 nights), higher than the estimated €109/night. You can book directly at https://www.lofthotel.sk/.",
+      "about": "LOFT Hotel Bratislava is a stylish 4-star boutique hotel located within walking distance of Bratislava's historic center, featuring an on-site craft brewery and contemporary design. While excellent for strolling to festive Christmas markets, the property is tailored to urban travelers and lacks pools or dedicated children's facilities. A 4-year-old will spend most of the trip bundled up in a stroller through chilly city streets.",
+      "value_case": "At €155/night, the pricing is standard for mid-December Christmas market demand, offering only a negligible discount against typical boutique hotel rates of €170/night.",
+      "why": "Direct Plovdiv flights reduce travel friction, but freezing weather and an urban boutique hotel without a pool provide modest practical value for a preschooler.",
+      "red_flags": "Sub-zero December temperatures combined with a lack of indoor play or pool facilities pose a significant risk of toddler exhaustion and cabin fever.",
+      "grounding": "LOFT Hotel Bratislava is a genuine 4-star property. Rates for Dec 18-21, 2026, reflect approximately €155/night (€465 total for 3 nights) rather than the estimated €109/night. Additionally, direct flights from Plovdiv to Bratislava are not operating, requiring alternate routing such as flying to Vienna followed by ground transit.",
+      "how_to_book": "Book directly via the hotel's official website at https://www.lofthotel.sk/ or through major platforms such as Booking.com. Note that the claimed €109/night rate is unavailable for these dates due to festive seasonal demand.",
+      "options": [
+        {
+          "dates": "Dec 18-21, 2026",
+          "nights": 3,
+          "price_per_night_eur": 155,
+          "total_eur": 465,
+          "source": "LOFT Hotel Bratislava official website live availability check 2026-11-23",
+          "booking_url": "https://www.lofthotel.sk/"
+        }
+      ],
+      "baseline_note": "",
+      "child_price_caveat": true
     }
   ]
 }

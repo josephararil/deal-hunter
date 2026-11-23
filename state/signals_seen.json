@@ -5,7 +5,7 @@
     "2026-08": 8,
     "2026-09": 10,
     "2026-10": 9,
-    "2026-11": 3
+    "2026-11": 4
   },
   "degraded_count": {
     "2026-08": 1
@@ -298,6 +298,30 @@
       "tier": "skip",
       "price_eur": 76.5,
       "name": "Saint George Palace"
+    },
+    "aaaadehiklmnopprstx": {
+      "date": "2026-11-23",
+      "tier": "skip",
+      "price_eur": 125.23,
+      "name": "Maxi Park Hotel & Spa"
+    },
+    "aeehlmmmnoprrty": {
+      "date": "2026-11-23",
+      "tier": "skip",
+      "price_eur": 81.3,
+      "name": "MPM Hotel Merryan"
+    },
+    "aaabefhillloorstttv": {
+      "date": "2026-11-23",
+      "tier": "skip",
+      "price_eur": 155,
+      "name": "LOFT Hotel Bratislava"
+    },
+    "spain:aaaacceehiillllnosttt": {
+      "date": "2026-11-23",
+      "tier": "good",
+      "price_eur": 536.6,
+      "name": "Hotel Castilla Alicante"
     }
   }
 }

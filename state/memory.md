@@ -1,6 +1,6 @@
-# Diamond Finder Memory — updated 2026-11-16
+# Diamond Finder Memory — updated 2026-11-23
 
-## Price Baselines (65 entries)
+## Price Baselines (68 entries)
 
 ### alexanderbeachhotelandspa|2026-11
 **Realistic:** ~€264.32/night &nbsp; **Updated:** 2026-11-09 &nbsp; **Samples:** 1
@@ -162,6 +162,16 @@ _Source: Booking.com (apidojo) live 2026-09-10_
 Verified Lucky Bansko Aparthotel SPA & Relax, 5-star for Nov 13-16, 2026: €122.12/night (€366.36 total, 3 nights), review 9.0. Price matches the Stage-1 estimate.
 _Source: Booking.com (apidojo) live 2026-10-10_
 
+### maxiparkhotelandspa|2026-12
+**Realistic:** ~€125.23/night &nbsp; **Updated:** 2026-11-23 &nbsp; **Samples:** 1
+Verified Maxi Park Hotel & Spa, 5-star for Dec 6-9, 2026: €125.23/night (€375.69 total, 3 nights), review 9.4. Price matches the Stage-1 estimate.
+_Source: Booking.com (apidojo) live 2026-11-23_
+
+### mpmhotelmerryan|2026-12
+**Realistic:** ~€81.3/night &nbsp; **Updated:** 2026-11-23 &nbsp; **Samples:** 1
+Verified MPM Family Hotel Merryan, 3-star for Dec 11-14, 2026: €81.3/night (€243.89 total, 3 nights), review 8.8. Price matches the Stage-1 estimate.
+_Source: Booking.com (apidojo) live 2026-11-23_
+
 ### mursalitsahotel|2027-01
 **Realistic:** ~€219.71/night &nbsp; **Updated:** 2026-09-01 &nbsp; **Samples:** 1
 Verified Hotel Mursalitsa by HMG - Half board, 3-star for Jan 14-17, 2027: €219.71/night (€659.12 total, 3 nights), review 8.7. Price corrected from the Stage-1 estimate.
@@ -216,6 +226,11 @@ _Source: Booking.com (apidojo) live 2026-08-31_
 **Realistic:** ~€132.95/night &nbsp; **Updated:** 2026-09-28 &nbsp; **Samples:** 3
 Verified Premier Luxury Mountain Resort, 5-star for Nov 6-9, 2026: €132.95/night (€398.86 total, 3 nights), review 8.8. Price matches the Stage-1 estimate.
 _Source: Booking.com (apidojo) live 2026-09-28_
+
+### premierluxurymountainresort|2026-12
+**Realistic:** ~€192.04/night &nbsp; **Updated:** 2026-11-23 &nbsp; **Samples:** 1
+Verified Premier Luxury Mountain Resort, 5-star for Dec 10-13, 2026: €192.04/night (€576.11 total, 3 nights), review 9.0. Price corrected from the Stage-1 estimate.
+_Source: Booking.com (apidojo) live 2026-11-23_
 
 ### prestigehotelandaquapark|2026-10
 **Realistic:** ~€1171.63/night &nbsp; **Updated:** 2026-10-07 &nbsp; **Samples:** 1
@@ -329,6 +344,10 @@ _Source: Booking.com (apidojo) live 2026-11-16_
 
 ## Outcome Ledger (200 entries)
 
+- · 2026-11-23 | Bansko, Bulgaria | Dec 10-13, 2026 | skip score=81->58 claimed=€149 actual=€192.04 — High-quality 5-star mountain resort amenities with heated indoor pools and a kids club deliver…
+- · 2026-11-23 | Velingrad, Bulgaria | Dec 06-09, 2026 | skip score=88->100 claimed=€135 actual=€125.23 — Top-tier thermal spa facilities, dedicated warm kids pools, and an effortless 75-minute drive make…
+- · 2026-11-23 | Pamporovo, Bulgaria | Dec 11-14, 2026 | skip score=58->68 claimed=€82 actual=€81.3 — A quick 90-minute drive provides easy mountain air, but the lack of an indoor swimming pool sharply…
+- · 2026-11-23 | Bratislava, Slovakia | Dec 18-21, 2026 | skip score=53->19 claimed=€109 actual=€155 — Direct Plovdiv flights reduce travel friction, but freezing weather and an urban boutique hotel…
 - · 2026-11-16 | Velingrad | Nov 24-27, 2026 | skip score=89->75 claimed=€128 actual=€336.87 — An effortless 75-minute drive pairs with top-tier 5-star thermal facilities including dedicated…
 - · 2026-11-16 | Bansko | Dec 3-6, 2026 | skip score=67->75 claimed=€100 actual=€76.5 — The spacious apartment setup and heated indoor pool offer comfortable low-friction family downtime,…
 - · 2026-11-16 | Thessaloniki | Nov 27-29, 2026 | skip score=60->58 claimed=€168 actual=€184.95 — A stylish 5-star base with an indoor pool, but a 3.5-hour drive plus international border crossing…
@@ -375,8 +394,4 @@ _Source: Booking.com (apidojo) live 2026-11-16_
 - 👍 2026-10-04 | Bansko, Bulgaria | 2026-10-23 to 2026-10-26 | good score=87->96 claimed=€122 actual=€122 — An easy 2.5-hour drive delivers exceptional, weather-proof family utility via one of Bulgaria's…
 - 👍 2026-10-01 | Velingrad Spa Retreat | Nov 6-9, 2026 | good score=85->97 claimed=€118 actual=€117.91 — A frictionless 1.5-hour drive delivers outstanding weather-proof family utility through excellent…
 - ❌ 2026-10-01 | Antalya Coastal Resort | Nov 10-17, 2026 | kill claimed=€104 — I checked the availability for Oz Hotels Sui for your requested dates of November 10–17, 2026.…
-- · 2026-10-01 | Rome City Break | Nov 5-10, 2026 | skip score=58->51 claimed=€135 actual=€184 — While Rome is a spectacular city, a 5-night walking-heavy itinerary with flight and connection…
-- 👍 2026-10-01 | Pamporovo Winter Prep | Dec 11-14, 2026 | good score=68->78 claimed=€82 actual=€128 — A straightforward drive to a local mountain resort provides a fun, low-friction introduction to…
-- · 2026-10-01 | Istanbul Cultural Long Stay | Oct 24-29, 2026 | skip score=52->39 claimed=€95 actual=€272.63 — A chaotic, culturally intense city and a long 4.5-hour drive offer very low relaxation value for a…
-- 👍 2026-09-28 | Velingrad, Bulgaria | Oct 13-16, 2026 | good score=88->100 claimed=€195.1 actual=€195.1 — A completely frictionless 1.5-hour drive delivers outstanding, guaranteed family utility through…
 _... and 150 earlier entries_

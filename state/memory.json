@@ -1051,61 +1051,51 @@
       "source": "Booking.com (apidojo) live 2026-11-16",
       "updated": "2026-11-16",
       "booking_name": "Hissar Spa Hotel"
+    },
+    "premierluxurymountainresort|2026-12": {
+      "samples": [
+        {
+          "price": 192.04,
+          "date": "2026-11-23",
+          "source": "Booking.com (apidojo) live 2026-11-23"
+        }
+      ],
+      "realistic_price_eur": 192.04,
+      "note": "Verified Premier Luxury Mountain Resort, 5-star for Dec 10-13, 2026: €192.04/night (€576.11 total, 3 nights), review 9.0. Price corrected from the Stage-1 estimate.",
+      "source": "Booking.com (apidojo) live 2026-11-23",
+      "updated": "2026-11-23",
+      "booking_name": "Premier Luxury Mountain Resort"
+    },
+    "maxiparkhotelandspa|2026-12": {
+      "samples": [
+        {
+          "price": 125.23,
+          "date": "2026-11-23",
+          "source": "Booking.com (apidojo) live 2026-11-23"
+        }
+      ],
+      "realistic_price_eur": 125.23,
+      "note": "Verified Maxi Park Hotel & Spa, 5-star for Dec 6-9, 2026: €125.23/night (€375.69 total, 3 nights), review 9.4. Price matches the Stage-1 estimate.",
+      "source": "Booking.com (apidojo) live 2026-11-23",
+      "updated": "2026-11-23",
+      "booking_name": "Maxi Park Hotel & Spa"
+    },
+    "mpmhotelmerryan|2026-12": {
+      "samples": [
+        {
+          "price": 81.3,
+          "date": "2026-11-23",
+          "source": "Booking.com (apidojo) live 2026-11-23"
+        }
+      ],
+      "realistic_price_eur": 81.3,
+      "note": "Verified MPM Family Hotel Merryan, 3-star for Dec 11-14, 2026: €81.3/night (€243.89 total, 3 nights), review 8.8. Price matches the Stage-1 estimate.",
+      "source": "Booking.com (apidojo) live 2026-11-23",
+      "updated": "2026-11-23",
+      "booking_name": "MPM Family Hotel Merryan"
     }
   },
   "ledger": [
-    {
-      "date": "2026-07-07",
-      "destination": "Rome City Break",
-      "window": "2026-08-04 to 2026-08-09",
-      "type": "hotel",
-      "claimed_price": 75,
-      "verdict": "skip",
-      "actual_price": 85,
-      "llm_score": 57,
-      "final_score": 65,
-      "source": "booking.com live search 2026-07-07",
-      "note": "While the on-site pools offer decent toddler utility, the exhausting logistics of driving to Sofia for a flight and navigating mid-summer heat in a major city heavily dilute the net family value."
-    },
-    {
-      "date": "2026-07-08",
-      "destination": "Velingrad SPA Retreat",
-      "window": "2026-08-18 to 2026-08-21",
-      "type": "hotel",
-      "claimed_price": 72,
-      "verdict": "diamond",
-      "actual_price": 105,
-      "llm_score": 82,
-      "final_score": 87,
-      "source": "Official hotel website and market aggregators (KAYAK/Booking.com) as of 2026-07-08",
-      "note": "An effortless 1.5-hour drive delivers outstanding family utility with warm mineral pools and kids' facilities perfect for a relaxing 3-night toddler break."
-    },
-    {
-      "date": "2026-07-08",
-      "destination": "Pirin Mountain Escape",
-      "window": "2026-08-13 to 2026-08-16",
-      "type": "hotel",
-      "claimed_price": 69,
-      "verdict": "good",
-      "actual_price": 103,
-      "llm_score": 81,
-      "final_score": 81,
-      "source": "Official property website price list 2026",
-      "note": "A highly manageable 2.5-hour drive provides immense safe, open-air utility in a cooler mountain setting with great pools, ideal for a short summer family escape."
-    },
-    {
-      "date": "2026-07-08",
-      "destination": "Sunny Beach Post-Peak Value Play",
-      "window": "2026-08-30 to 2026-09-04",
-      "type": "hotel",
-      "claimed_price": 58,
-      "verdict": "skip",
-      "actual_price": 165,
-      "llm_score": 76,
-      "final_score": 48,
-      "source": "Festa Hotels official site / Booking aggregators live check",
-      "note": "A straightforward 3-hour highway drive offers solid late-summer beach utility with good pools, though the 5-night duration approaches the limit for a standard resort stay."
-    },
     {
       "date": "2026-07-08",
       "destination": "Corfu Late Summer Beach Break",
@@ -3653,6 +3643,58 @@
       "final_score": 76,
       "source": "Booking.com (apidojo) live 2026-11-16",
       "note": "A stress-free 45-minute drive unlocks reliable thermal mineral pools and a dedicated warm kids' splash pool in an easygoing parkland setting."
+    },
+    {
+      "date": "2026-11-23",
+      "destination": "Bansko, Bulgaria",
+      "window": "Dec 10-13, 2026",
+      "type": "hotel",
+      "claimed_price": 149,
+      "verdict": "skip",
+      "actual_price": 192.04,
+      "llm_score": 81,
+      "final_score": 58,
+      "source": "Booking.com (apidojo) live 2026-11-23",
+      "note": "High-quality 5-star mountain resort amenities with heated indoor pools and a kids club deliver relaxing family utility, though pre-season Bansko limits outdoor activities."
+    },
+    {
+      "date": "2026-11-23",
+      "destination": "Velingrad, Bulgaria",
+      "window": "Dec 06-09, 2026",
+      "type": "hotel",
+      "claimed_price": 135,
+      "verdict": "skip",
+      "actual_price": 125.23,
+      "llm_score": 88,
+      "final_score": 100,
+      "source": "Booking.com (apidojo) live 2026-11-23",
+      "note": "Top-tier thermal spa facilities, dedicated warm kids pools, and an effortless 75-minute drive make this an exceptionally high-utility winter family getaway."
+    },
+    {
+      "date": "2026-11-23",
+      "destination": "Pamporovo, Bulgaria",
+      "window": "Dec 11-14, 2026",
+      "type": "hotel",
+      "claimed_price": 82,
+      "verdict": "skip",
+      "actual_price": 81.3,
+      "llm_score": 58,
+      "final_score": 68,
+      "source": "Booking.com (apidojo) live 2026-11-23",
+      "note": "A quick 90-minute drive provides easy mountain air, but the lack of an indoor swimming pool sharply restricts entertainment for a 4-year-old in December."
+    },
+    {
+      "date": "2026-11-23",
+      "destination": "Bratislava, Slovakia",
+      "window": "Dec 18-21, 2026",
+      "type": "hotel",
+      "claimed_price": 109,
+      "verdict": "skip",
+      "actual_price": 155,
+      "llm_score": 53,
+      "final_score": 19,
+      "source": "LOFT Hotel Bratislava official website live availability check 2026-11-23",
+      "note": "Direct Plovdiv flights reduce travel friction, but freezing weather and an urban boutique hotel without a pool provide modest practical value for a preschooler."
     }
   ],
   "spain_dest": {

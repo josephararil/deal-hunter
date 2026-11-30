@@ -5,7 +5,7 @@
     "2026-08": 8,
     "2026-09": 10,
     "2026-10": 9,
-    "2026-11": 4
+    "2026-11": 5
   },
   "degraded_count": {
     "2026-08": 1
@@ -322,6 +322,18 @@
       "tier": "good",
       "price_eur": 536.6,
       "name": "Hotel Castilla Alicante"
+    },
+    "aaaaabcdeeikllmnnnoooppqstux": {
+      "date": "2026-11-30",
+      "tier": "skip",
+      "price_eur": 116.39,
+      "name": "Balneo Complex & Spa Aquatonik"
+    },
+    "aaehklort": {
+      "date": "2026-11-30",
+      "tier": "skip",
+      "price_eur": 126.64,
+      "name": "Akra Hotel"
     }
   }
 }

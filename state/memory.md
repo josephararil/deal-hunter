@@ -1,6 +1,11 @@
-# Diamond Finder Memory — updated 2026-11-23
+# Diamond Finder Memory — updated 2026-11-30
 
-## Price Baselines (68 entries)
+## Price Baselines (72 entries)
+
+### akrahotel|2027-01
+**Realistic:** ~€126.64/night &nbsp; **Updated:** 2026-11-30 &nbsp; **Samples:** 1
+Verified Akra Antalya, 5-star for Jan 16-23, 2027: €126.64/night (€886.51 total, 7 nights), review 9.3. Price corrected from the Stage-1 estimate.
+_Source: Booking.com (apidojo) live 2026-11-30_
 
 ### alexanderbeachhotelandspa|2026-11
 **Realistic:** ~€264.32/night &nbsp; **Updated:** 2026-11-09 &nbsp; **Samples:** 1
@@ -42,10 +47,20 @@ _Source: Booking.com (apidojo) live 2026-09-04_
 Verified Augusta SPA Hotel, 3-star for Nov 8-11, 2026: €189.21/night (€567.63 total, 3 nights), review 8.2. Price corrected from the Stage-1 estimate.
 _Source: Booking.com (apidojo) live 2026-10-26_
 
+### augustaspahotel|2027-01
+**Realistic:** ~€163.82/night &nbsp; **Updated:** 2026-11-30 &nbsp; **Samples:** 1
+Verified Augusta SPA Hotel, 3-star for Jan 8-11, 2027: €163.82/night (€491.45 total, 3 nights), review 8.2. Price corrected from the Stage-1 estimate.
+_Source: Booking.com (apidojo) live 2026-11-30_
+
 ### balneocomplexandspaaquatonik|2026-08
 **Realistic:** ~€116.39/night &nbsp; **Updated:** 2026-07-17 &nbsp; **Samples:** 1
 Verified Balneo Complex & Spa Aquatonik, 4-star for Aug 21-24, 2026: €116.39/night (€349.16 total, 3 nights), review 8.9. Price matches the Stage-1 estimate.
 _Source: Booking.com (apidojo) live 2026-07-17_
+
+### balneocomplexandspaaquatonik|2027-01
+**Realistic:** ~€116.39/night &nbsp; **Updated:** 2026-11-30 &nbsp; **Samples:** 1
+Verified Balneo Complex & Spa Aquatonik, 4-star for Jan 11-14, 2027: €116.39/night (€349.16 total, 3 nights), review 8.9. Price corrected from the Stage-1 estimate.
+_Source: Booking.com (apidojo) live 2026-11-30_
 
 ### concordedeluxeresort|2026-11
 **Realistic:** ~€221.01/night &nbsp; **Updated:** 2026-10-26 &nbsp; **Samples:** 1
@@ -232,6 +247,11 @@ _Source: Booking.com (apidojo) live 2026-09-28_
 Verified Premier Luxury Mountain Resort, 5-star for Dec 10-13, 2026: €192.04/night (€576.11 total, 3 nights), review 9.0. Price corrected from the Stage-1 estimate.
 _Source: Booking.com (apidojo) live 2026-11-23_
 
+### premierluxurymountainresort|2027-01
+**Realistic:** ~€336.4/night &nbsp; **Updated:** 2026-11-30 &nbsp; **Samples:** 1
+Verified Premier Luxury Mountain Resort, 5-star for Jan 18-21, 2027: €336.4/night (€1009.21 total, 3 nights), review 9.0. Price corrected from the Stage-1 estimate.
+_Source: Booking.com (apidojo) live 2026-11-30_
+
 ### prestigehotelandaquapark|2026-10
 **Realistic:** ~€1171.63/night &nbsp; **Updated:** 2026-10-07 &nbsp; **Samples:** 1
 Verified Prestige Hotel and Aquapark - All inclusive, 4-star for Oct 23-26, 2026: €1171.63/night (€3514.9 total, 3 nights), review 8.2. Price corrected from the Stage-1 estimate.
@@ -344,6 +364,10 @@ _Source: Booking.com (apidojo) live 2026-11-16_
 
 ## Outcome Ledger (200 entries)
 
+- · 2026-11-30 | Velingrad, Balneo Complex & Spa Aquatonik | Jan 11-14, 2027 | skip score=73->76 claimed=€90 actual=€116.39 — An effortless 90-minute drive unlocks extensive heated indoor mineral pools and reliable kids'…
+- · 2026-11-30 | Bansko, Premier Luxury Mountain Resort | Jan 18-21, 2027 | skip score=72->0 claimed=€149 actual=€336.4 — Top-tier 5-star mountain comforts, a warm indoor pool, and an indoor kids' club provide cozy winter…
+- · 2026-11-30 | Hisarya, Augusta SPA Hotel | Jan 8-11, 2027 | skip score=52->31 claimed=€66 actual=€163.82 — A quick 45-minute drive provides warm mineral pools, but dated 3-star facilities and an inflated…
+- · 2026-11-30 | Antalya, Akra Hotel | Jan 16-23, 2027 | skip score=71->52 claimed=€95 actual=€126.64 — Superb 5-star luxury with heated indoor swimming and an entertainment center delivers comfort,…
 - · 2026-11-23 | Bansko, Bulgaria | Dec 10-13, 2026 | skip score=81->58 claimed=€149 actual=€192.04 — High-quality 5-star mountain resort amenities with heated indoor pools and a kids club deliver…
 - · 2026-11-23 | Velingrad, Bulgaria | Dec 06-09, 2026 | skip score=88->100 claimed=€135 actual=€125.23 — Top-tier thermal spa facilities, dedicated warm kids pools, and an effortless 75-minute drive make…
 - · 2026-11-23 | Pamporovo, Bulgaria | Dec 11-14, 2026 | skip score=58->68 claimed=€82 actual=€81.3 — A quick 90-minute drive provides easy mountain air, but the lack of an indoor swimming pool sharply…
@@ -390,8 +414,4 @@ _Source: Booking.com (apidojo) live 2026-11-16_
 - · 2026-10-07 | Golden Sands Indoor Aquapark | Oct 23-26, 2026 | skip score=35->0 claimed=€75 actual=€1171.63 — A 4-hour drive to a completely dead Black Sea resort in late October heavily limits utility, as…
 - 👍 2026-10-04 | Velingrad, Bulgaria | 2026-11-06 to 2026-11-09 | good score=83->97 claimed=€135 actual=€133.96 — A completely frictionless 1.5-hour drive provides excellent, weather-proof family utility with warm…
 - · 2026-10-04 | Antalya, Turkey | 2026-11-01 to 2026-11-08 | skip score=73->63 claimed=€110 actual=€110 — A solid 7-night coastal escape that offers good indoor amenities and reliable brand quality, though…
-- · 2026-10-04 | Bari, Italy | 2026-11-12 to 2026-11-17 | skip score=54->57 claimed=€85 actual=€22.0 — While Bari is charming, a 5-night city break requires walking-heavy days that offer modest utility…
-- 👍 2026-10-04 | Bansko, Bulgaria | 2026-10-23 to 2026-10-26 | good score=87->96 claimed=€122 actual=€122 — An easy 2.5-hour drive delivers exceptional, weather-proof family utility via one of Bulgaria's…
-- 👍 2026-10-01 | Velingrad Spa Retreat | Nov 6-9, 2026 | good score=85->97 claimed=€118 actual=€117.91 — A frictionless 1.5-hour drive delivers outstanding weather-proof family utility through excellent…
-- ❌ 2026-10-01 | Antalya Coastal Resort | Nov 10-17, 2026 | kill claimed=€104 — I checked the availability for Oz Hotels Sui for your requested dates of November 10–17, 2026.…
 _... and 150 earlier entries_

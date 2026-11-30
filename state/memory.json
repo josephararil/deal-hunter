@@ -1093,61 +1093,65 @@
       "source": "Booking.com (apidojo) live 2026-11-23",
       "updated": "2026-11-23",
       "booking_name": "MPM Family Hotel Merryan"
+    },
+    "balneocomplexandspaaquatonik|2027-01": {
+      "samples": [
+        {
+          "price": 116.39,
+          "date": "2026-11-30",
+          "source": "Booking.com (apidojo) live 2026-11-30"
+        }
+      ],
+      "realistic_price_eur": 116.39,
+      "note": "Verified Balneo Complex & Spa Aquatonik, 4-star for Jan 11-14, 2027: €116.39/night (€349.16 total, 3 nights), review 8.9. Price corrected from the Stage-1 estimate.",
+      "source": "Booking.com (apidojo) live 2026-11-30",
+      "updated": "2026-11-30",
+      "booking_name": "Balneo Complex & Spa Aquatonik"
+    },
+    "premierluxurymountainresort|2027-01": {
+      "samples": [
+        {
+          "price": 336.4,
+          "date": "2026-11-30",
+          "source": "Booking.com (apidojo) live 2026-11-30"
+        }
+      ],
+      "realistic_price_eur": 336.4,
+      "note": "Verified Premier Luxury Mountain Resort, 5-star for Jan 18-21, 2027: €336.4/night (€1009.21 total, 3 nights), review 9.0. Price corrected from the Stage-1 estimate.",
+      "source": "Booking.com (apidojo) live 2026-11-30",
+      "updated": "2026-11-30",
+      "booking_name": "Premier Luxury Mountain Resort"
+    },
+    "augustaspahotel|2027-01": {
+      "samples": [
+        {
+          "price": 163.82,
+          "date": "2026-11-30",
+          "source": "Booking.com (apidojo) live 2026-11-30"
+        }
+      ],
+      "realistic_price_eur": 163.82,
+      "note": "Verified Augusta SPA Hotel, 3-star for Jan 8-11, 2027: €163.82/night (€491.45 total, 3 nights), review 8.2. Price corrected from the Stage-1 estimate.",
+      "source": "Booking.com (apidojo) live 2026-11-30",
+      "updated": "2026-11-30",
+      "booking_name": "Augusta SPA Hotel"
+    },
+    "akrahotel|2027-01": {
+      "samples": [
+        {
+          "price": 126.64,
+          "date": "2026-11-30",
+          "source": "Booking.com (apidojo) live 2026-11-30"
+        }
+      ],
+      "realistic_price_eur": 126.64,
+      "note": "Verified Akra Antalya, 5-star for Jan 16-23, 2027: €126.64/night (€886.51 total, 7 nights), review 9.3. Price corrected from the Stage-1 estimate.",
+      "source": "Booking.com (apidojo) live 2026-11-30",
+      "updated": "2026-11-30",
+      "booking_name": "Akra Antalya"
     }
   },
   "ledger": [
-    {
-      "date": "2026-07-08",
-      "destination": "Corfu Late Summer Beach Break",
-      "window": "2026-09-08 to 2026-09-13",
-      "type": "hotel",
-      "claimed_price": 120,
-      "verdict": "skip",
-      "actual_price": 218,
-      "llm_score": 56,
-      "final_score": 4,
-      "source": "Booking.com, Expedia, and Trivago live search 2026-07-08",
-      "note": "Despite massive on-site toddler utility from the waterpark, the exhausting logistics and unquoted costs of driving to Sofia for a flight severely drain the net family value."
-    },
-    {
-      "date": "2026-07-09",
-      "destination": "Velingrad Spa & Thermal Break",
-      "window": "Jul 24 - Jul 27, 2026",
-      "type": "hotel",
-      "claimed_price": 85,
-      "verdict": "good",
-      "actual_price": 128,
-      "llm_score": 82,
-      "final_score": 77,
-      "source": "booking.com live search 2026-07-09",
-      "note": "An effortless 1.5-hour drive delivers outstanding family utility with thermal mineral pools and dedicated kids' areas, perfect for a relaxed 3-night weekend."
-    },
-    {
-      "date": "2026-07-09",
-      "destination": "Milan & Northern Italy City Break",
-      "window": "Jul 15 - Jul 20, 2026",
-      "type": "hotel",
-      "claimed_price": 115,
-      "verdict": "skip",
-      "actual_price": 142,
-      "llm_score": 68,
-      "final_score": 56,
-      "source": "Accor official website dynamic check 2026-07-09",
-      "note": "Direct flights from Plovdiv minimize transit friction, and the hotel's family infrastructure is strong, but a 5-night city break in mid-July heat offers only moderate utility for a 4-year-old."
-    },
-    {
-      "date": "2026-07-09",
-      "destination": "Bansko Summer Mountain Escape",
-      "window": "Aug 7 - Aug 10, 2026",
-      "type": "hotel",
-      "claimed_price": 78,
-      "verdict": "diamond",
-      "actual_price": 104,
-      "llm_score": 81,
-      "final_score": 87,
-      "source": "Lucky Bansko official website 'Summer SPA vacation' offer",
-      "note": "A manageable 2.5-hour drive unlocks excellent summer mountain utility, featuring cooler temperatures, massive pools, and stellar kids' clubs perfectly suited for a 3-night break."
-    },
     {
       "date": "2026-07-09",
       "destination": "Hisarya Ultra-Local Thermal Retreat",
@@ -3695,6 +3699,58 @@
       "final_score": 19,
       "source": "LOFT Hotel Bratislava official website live availability check 2026-11-23",
       "note": "Direct Plovdiv flights reduce travel friction, but freezing weather and an urban boutique hotel without a pool provide modest practical value for a preschooler."
+    },
+    {
+      "date": "2026-11-30",
+      "destination": "Velingrad, Balneo Complex & Spa Aquatonik",
+      "window": "Jan 11-14, 2027",
+      "type": "hotel",
+      "claimed_price": 90,
+      "verdict": "skip",
+      "actual_price": 116.39,
+      "llm_score": 73,
+      "final_score": 76,
+      "source": "Booking.com (apidojo) live 2026-11-30",
+      "note": "An effortless 90-minute drive unlocks extensive heated indoor mineral pools and reliable kids' facilities, delivering great winter family downtime with virtually zero transit friction."
+    },
+    {
+      "date": "2026-11-30",
+      "destination": "Bansko, Premier Luxury Mountain Resort",
+      "window": "Jan 18-21, 2027",
+      "type": "hotel",
+      "claimed_price": 149,
+      "verdict": "skip",
+      "actual_price": 336.4,
+      "llm_score": 72,
+      "final_score": 0,
+      "source": "Booking.com (apidojo) live 2026-11-30",
+      "note": "Top-tier 5-star mountain comforts, a warm indoor pool, and an indoor kids' club provide cozy winter shelter, though 2.5 hours of mountain driving and peak ski crowds introduce moderate friction."
+    },
+    {
+      "date": "2026-11-30",
+      "destination": "Hisarya, Augusta SPA Hotel",
+      "window": "Jan 8-11, 2027",
+      "type": "hotel",
+      "claimed_price": 66,
+      "verdict": "skip",
+      "actual_price": 163.82,
+      "llm_score": 52,
+      "final_score": 31,
+      "source": "Booking.com (apidojo) live 2026-11-30",
+      "note": "A quick 45-minute drive provides warm mineral pools, but dated 3-star facilities and an inflated nightly rate offer unexceptional net family value."
+    },
+    {
+      "date": "2026-11-30",
+      "destination": "Antalya, Akra Hotel",
+      "window": "Jan 16-23, 2027",
+      "type": "hotel",
+      "claimed_price": 95,
+      "verdict": "skip",
+      "actual_price": 126.64,
+      "llm_score": 71,
+      "final_score": 52,
+      "source": "Booking.com (apidojo) live 2026-11-30",
+      "note": "Superb 5-star luxury with heated indoor swimming and an entertainment center delivers comfort, though Sofia airport transit and a full 7-night winter stay in an urban cliffside hotel limit toddler…"
     }
   ],
   "spain_dest": {

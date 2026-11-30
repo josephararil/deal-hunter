@@ -5389,6 +5389,76 @@
       ],
       "baseline_note": "",
       "child_price_caveat": true
+    },
+    {
+      "date": "2026-11-30",
+      "deal_id": 1,
+      "destination": "Velingrad, Balneo Complex & Spa Aquatonik",
+      "type": "hotel",
+      "window": "Jan 11-14, 2027",
+      "tier": "skip",
+      "llm_score": 73,
+      "price_adj": 0,
+      "transit_adj": 3,
+      "final_score": 76,
+      "flight_cost_eur_total": null,
+      "ground_transport_eur": null,
+      "effective_ppn": null,
+      "confidence": "high",
+      "summary": "Verified Balneo Complex & Spa Aquatonik, 4-star for Jan 11-14, 2027: €116.39/night (€349.16 total, 3 nights), review 8.9. Price corrected from the Stage-1 estimate.",
+      "about": "Balneo Complex & Spa Aquatonik is a well-established 4-star wellness resort next to Lake Kleptuza in Velingrad, backed by a strong 8.9 review score. Its standout feature is a massive indoor aquatonic mineral pool with dozens of hydromassage points, accompanied by dedicated thermal zones, an indoor children's playroom, and casual dining. For a 4-year-old, it offers warm water swimming and easy lakeside walks without any of the fatigue associated with long journeys.",
+      "value_case": "At €116/night for mid-week January dates, this is a fair rate against typical winter pricing of €130-150/night for full-service 4-star balneo resorts in Velingrad.",
+      "why": "An effortless 90-minute drive unlocks extensive heated indoor mineral pools and reliable kids' facilities, delivering great winter family downtime with virtually zero transit friction.",
+      "red_flags": "The intensive hydromassage water jets in the main pool can be overwhelming for smaller toddlers, so check access rules for the gentler warm pools.",
+      "grounding": "Booking.com (apidojo) /properties/v2/list for 2027-01-11–2027-01-14, currency=EUR, adults=2, children=[4]. Property class: 4-star. Review score: 8.9. Live rate: €116.39/night (€349.16 total).",
+      "how_to_book": "Book at https://www.booking.com/searchresults.html?ss=Balneo+Complex+%26+Spa+Aquatonik&checkin=2027-01-11&checkout=2027-01-14&group_adults=2&group_children=1&age=4",
+      "options": [
+        {
+          "dates": "Jan 11-14, 2027",
+          "nights": 3,
+          "price_per_night_eur": 116.39,
+          "total_eur": 349.16,
+          "source": "Booking.com (apidojo) live 2026-11-30",
+          "booking_url": "https://www.booking.com/searchresults.html?ss=Balneo+Complex+%26+Spa+Aquatonik&checkin=2027-01-11&checkout=2027-01-14&group_adults=2&group_children=1&age=4"
+        }
+      ],
+      "baseline_note": "",
+      "child_price_caveat": true
+    },
+    {
+      "date": "2026-11-30",
+      "deal_id": 4,
+      "destination": "Antalya, Akra Hotel",
+      "type": "hotel",
+      "window": "Jan 16-23, 2027",
+      "tier": "skip",
+      "llm_score": 71,
+      "price_adj": -16,
+      "transit_adj": -3,
+      "final_score": 52,
+      "flight_cost_eur_total": 420,
+      "ground_transport_eur": 120,
+      "effective_ppn": 203.78285714285715,
+      "confidence": "high",
+      "summary": "Verified Akra Antalya, 5-star for Jan 16-23, 2027: €126.64/night (€886.51 total, 7 nights), review 9.3. Price corrected from the Stage-1 estimate.",
+      "about": "Akra Hotel is a premier 5-star coastal property set high on Antalya's cliffs, holding a sterling 9.3 review score. It offers heated indoor pools, world-class dining, and the on-site 'For Fun' family entertainment center featuring bowling and indoor play zones. While Mediterranean swimming is closed in January, mild 15°C coastal weather allows for seaside park strolls and outdoor playground visits.",
+      "value_case": "At €127/night, this is a solid low-season rate for a top-tier Turkish 5-star hotel that typically runs €150-170/night in winter and double that in summer.",
+      "why": "Superb 5-star luxury with heated indoor swimming and an entertainment center delivers comfort, though Sofia airport transit and a full 7-night winter stay in an urban cliffside hotel limit toddler utility.",
+      "red_flags": "This is an urban cliff-perched hotel without direct sandy beach access, requiring taxis or walks along city streets to reach parks and child-friendly open green spaces.",
+      "grounding": "Booking.com (apidojo) /properties/v2/list for 2027-01-16–2027-01-23, currency=EUR, adults=2, children=[4]. Property class: 5-star. Review score: 9.3. Live rate: €126.64/night (€886.51 total).",
+      "how_to_book": "Book at https://www.booking.com/searchresults.html?ss=Akra+Antalya&checkin=2027-01-16&checkout=2027-01-23&group_adults=2&group_children=1&age=4",
+      "options": [
+        {
+          "dates": "Jan 16-23, 2027",
+          "nights": 7,
+          "price_per_night_eur": 126.64,
+          "total_eur": 886.51,
+          "source": "Booking.com (apidojo) live 2026-11-30",
+          "booking_url": "https://www.booking.com/searchresults.html?ss=Akra+Antalya&checkin=2027-01-16&checkout=2027-01-23&group_adults=2&group_children=1&age=4"
+        }
+      ],
+      "baseline_note": "",
+      "child_price_caveat": true
     }
   ]
 }

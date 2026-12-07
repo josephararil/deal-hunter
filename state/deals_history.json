@@ -5459,6 +5459,76 @@
       ],
       "baseline_note": "",
       "child_price_caveat": true
+    },
+    {
+      "date": "2026-12-07",
+      "deal_id": 4,
+      "destination": "Istanbul, Turkey",
+      "type": "hotel",
+      "window": "Jan 14-18, 2027",
+      "tier": "skip",
+      "llm_score": 74,
+      "price_adj": 11,
+      "transit_adj": -3,
+      "final_score": 82,
+      "flight_cost_eur_total": null,
+      "ground_transport_eur": null,
+      "effective_ppn": null,
+      "confidence": "high",
+      "summary": "Verified Address Istanbul, 5-star for Jan 14-18, 2027: €258.77/night (€1035.09 total, 4 nights), review 9.4. Price corrected from the Stage-1 estimate.",
+      "about": "Address Istanbul is an ultra-luxury 5-star hotel boasting an exceptional 9.4 review score, situated in the modern Emaar Square development on Istanbul's Asian side. Standout amenities include a heated indoor pool, signature luxury spa, and seamless direct interior access to the vast Emaar Square Mall. For a 4-year-old, this provides completely climate-controlled winter fun including the Emaar Aquarium & Underwater Zoo and soft-play facilities without having to brave January rain or cold.",
+      "value_case": "At €259/night, this offers a meaningful markdown on a top-tier Address property that normally sells for €320–€360/night in winter. It delivers premier international luxury and integrated entertainment at a substantial discount against standard rack rates.",
+      "why": "Outstanding 5-star luxury with weatherproof indoor connection to an aquarium and indoor play centers, offset by international border and metropolitan driving friction.",
+      "red_flags": "Unpredictable border wait times at Kapitan Andreevo and heavy Istanbul Asian-side traffic can easily push door-to-door drive time past 5–6 hours with a toddler.",
+      "grounding": "Booking.com (apidojo) /properties/v2/list for 2027-01-14–2027-01-18, currency=EUR, adults=2, children=[4]. Property class: 5-star. Review score: 9.4. Live rate: €258.77/night (€1035.09 total).",
+      "how_to_book": "Book at https://www.booking.com/searchresults.html?ss=Address+Istanbul&checkin=2027-01-14&checkout=2027-01-18&group_adults=2&group_children=1&age=4",
+      "options": [
+        {
+          "dates": "Jan 14-18, 2027",
+          "nights": 4,
+          "price_per_night_eur": 258.77,
+          "total_eur": 1035.09,
+          "source": "Booking.com (apidojo) live 2026-12-07",
+          "booking_url": "https://www.booking.com/searchresults.html?ss=Address+Istanbul&checkin=2027-01-14&checkout=2027-01-18&group_adults=2&group_children=1&age=4"
+        }
+      ],
+      "baseline_note": "",
+      "child_price_caveat": true
+    },
+    {
+      "date": "2026-12-07",
+      "deal_id": 2,
+      "destination": "Bansko, Bulgaria",
+      "type": "hotel",
+      "window": "Jan 17-20, 2027",
+      "tier": "skip",
+      "llm_score": 84,
+      "price_adj": -29,
+      "transit_adj": 3,
+      "final_score": 58,
+      "flight_cost_eur_total": null,
+      "ground_transport_eur": null,
+      "effective_ppn": null,
+      "confidence": "high",
+      "summary": "Verified Lucky Bansko Aparthotel SPA & Relax, 5-star for Jan 17-20, 2027: €191.96/night (€575.87 total, 3 nights), review 9.0. Price corrected from the Stage-1 estimate.",
+      "about": "Lucky Bansko Aparthotel SPA & Relax is a celebrated 5-star property holding a 9.0 review score, renowned as one of Bulgaria's most family-focused mountain resorts. Standout amenities include heated indoor bio-pools with salt electrolysis and shallow kids' sections, a complimentary supervised indoor playground, gaming zones, and spacious apartment layouts with kitchenettes. For a 4-year-old, it guarantees warm, engaging indoor recreation regardless of winter mountain weather outside.",
+      "value_case": "At €192/night in the middle of ski season, this is an attractive rate for Lucky Bansko, which routinely commands €230–€260/night during mid-winter operations. It undercuts typical peak rates while delivering far superior family infrastructure compared to standard Bansko hotels.",
+      "why": "Bulgaria's benchmark family mountain hotel pairs exceptional heated indoor bio-pools and dedicated toddler amenities with a manageable 2.5-hour drive.",
+      "red_flags": "High ski-season occupancy means indoor pool zones and family dining areas can become busy and noisy during peak late-afternoon hours.",
+      "grounding": "Booking.com (apidojo) /properties/v2/list for 2027-01-17–2027-01-20, currency=EUR, adults=2, children=[4]. Property class: 5-star. Review score: 9.0. Live rate: €191.96/night (€575.87 total).",
+      "how_to_book": "Book at https://www.booking.com/searchresults.html?ss=Lucky+Bansko+Aparthotel+SPA+%26+Relax&checkin=2027-01-17&checkout=2027-01-20&group_adults=2&group_children=1&age=4",
+      "options": [
+        {
+          "dates": "Jan 17-20, 2027",
+          "nights": 3,
+          "price_per_night_eur": 191.96,
+          "total_eur": 575.87,
+          "source": "Booking.com (apidojo) live 2026-12-07",
+          "booking_url": "https://www.booking.com/searchresults.html?ss=Lucky+Bansko+Aparthotel+SPA+%26+Relax&checkin=2027-01-17&checkout=2027-01-20&group_adults=2&group_children=1&age=4"
+        }
+      ],
+      "baseline_note": "",
+      "child_price_caveat": true
     }
   ]
 }

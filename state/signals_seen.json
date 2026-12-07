@@ -5,7 +5,8 @@
     "2026-08": 8,
     "2026-09": 10,
     "2026-10": 9,
-    "2026-11": 5
+    "2026-11": 5,
+    "2026-12": 1
   },
   "degraded_count": {
     "2026-08": 1
@@ -334,6 +335,18 @@
       "tier": "skip",
       "price_eur": 126.64,
       "name": "Akra Hotel"
+    },
+    "aabddeilnrssstu": {
+      "date": "2026-12-07",
+      "tier": "skip",
+      "price_eur": 258.77,
+      "name": "Address Istanbul"
+    },
+    "aaabcehkkllnooprsttuy": {
+      "date": "2026-12-07",
+      "tier": "skip",
+      "price_eur": 191.96,
+      "name": "Lucky Bansko Aparthotel"
     }
   }
 }

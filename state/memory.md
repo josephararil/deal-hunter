@@ -1,6 +1,11 @@
-# Diamond Finder Memory — updated 2026-11-30
+# Diamond Finder Memory — updated 2026-12-07
 
-## Price Baselines (72 entries)
+## Price Baselines (75 entries)
+
+### addressistanbul|2027-01
+**Realistic:** ~€258.77/night &nbsp; **Updated:** 2026-12-07 &nbsp; **Samples:** 1
+Verified Address Istanbul, 5-star for Jan 14-18, 2027: €258.77/night (€1035.09 total, 4 nights), review 9.4. Price corrected from the Stage-1 estimate.
+_Source: Booking.com (apidojo) live 2026-12-07_
 
 ### akrahotel|2027-01
 **Realistic:** ~€126.64/night &nbsp; **Updated:** 2026-11-30 &nbsp; **Samples:** 1
@@ -152,6 +157,11 @@ _Source: Booking.com (apidojo) live 2026-07-22_
 Verified Perelik Hotel, 5-star for Dec 11-14, 2026: €187.52/night (€562.57 total, 3 nights), review 8.3. Price corrected from the Stage-1 estimate.
 _Source: Booking.com (apidojo) live 2026-10-15_
 
+### hotelperelik|2027-01
+**Realistic:** ~€224.22/night &nbsp; **Updated:** 2026-12-07 &nbsp; **Samples:** 1
+Verified Perelik Hotel, 5-star for Jan 11-14, 2027: €224.22/night (€672.66 total, 3 nights), review 8.4. Price corrected from the Stage-1 estimate.
+_Source: Booking.com (apidojo) live 2026-12-07_
+
 ### huromacampingintown|2026-08
 **Realistic:** ~€63.89/night &nbsp; **Updated:** 2026-07-02 &nbsp; **Samples:** 1
 Verified hu Roma Camping In Town for Aug 6-10, 2026: €63.89/night (€255.56 total, 4 nights), review 8.5. Price matches the Stage-1 estimate.
@@ -176,6 +186,11 @@ _Source: Booking.com (apidojo) live 2026-09-10_
 **Realistic:** ~€122.12/night &nbsp; **Updated:** 2026-10-10 &nbsp; **Samples:** 3
 Verified Lucky Bansko Aparthotel SPA & Relax, 5-star for Nov 13-16, 2026: €122.12/night (€366.36 total, 3 nights), review 9.0. Price matches the Stage-1 estimate.
 _Source: Booking.com (apidojo) live 2026-10-10_
+
+### luckybanskoaparthotel|2027-01
+**Realistic:** ~€191.96/night &nbsp; **Updated:** 2026-12-07 &nbsp; **Samples:** 1
+Verified Lucky Bansko Aparthotel SPA & Relax, 5-star for Jan 17-20, 2027: €191.96/night (€575.87 total, 3 nights), review 9.0. Price corrected from the Stage-1 estimate.
+_Source: Booking.com (apidojo) live 2026-12-07_
 
 ### maxiparkhotelandspa|2026-12
 **Realistic:** ~€125.23/night &nbsp; **Updated:** 2026-11-23 &nbsp; **Samples:** 1
@@ -364,6 +379,9 @@ _Source: Booking.com (apidojo) live 2026-11-16_
 
 ## Outcome Ledger (200 entries)
 
+- · 2026-12-07 | Bansko, Bulgaria | Jan 17-20, 2027 | skip score=84->58 claimed=€140 actual=€191.96 — Bulgaria's benchmark family mountain hotel pairs exceptional heated indoor bio-pools and dedicated…
+- · 2026-12-07 | Pamporovo, Bulgaria | Jan 11-14, 2027 | skip score=72->65 claimed=€160 actual=€224.22 — An effortless 85-minute drive brings direct indoor access to a large heated pool and spa complex,…
+- · 2026-12-07 | Istanbul, Turkey | Jan 14-18, 2027 | skip score=74->82 claimed=€195 actual=€258.77 — Outstanding 5-star luxury with weatherproof indoor connection to an aquarium and indoor play…
 - · 2026-11-30 | Velingrad, Balneo Complex & Spa Aquatonik | Jan 11-14, 2027 | skip score=73->76 claimed=€90 actual=€116.39 — An effortless 90-minute drive unlocks extensive heated indoor mineral pools and reliable kids'…
 - · 2026-11-30 | Bansko, Premier Luxury Mountain Resort | Jan 18-21, 2027 | skip score=72->0 claimed=€149 actual=€336.4 — Top-tier 5-star mountain comforts, a warm indoor pool, and an indoor kids' club provide cozy winter…
 - · 2026-11-30 | Hisarya, Augusta SPA Hotel | Jan 8-11, 2027 | skip score=52->31 claimed=€66 actual=€163.82 — A quick 45-minute drive provides warm mineral pools, but dated 3-star facilities and an inflated…
@@ -411,7 +429,4 @@ _Source: Booking.com (apidojo) live 2026-11-16_
 - · 2026-10-10 | MSC Lirica 7-Night Mediterranean Cruise | Jan 11-18, 2027 | skip score=18->30 claimed=€135 actual=€33.7 — A multi-destination Mediterranean winter cruise presents a logistics nightmare for a 4-year-old,…
 - 👍 2026-10-07 | Velingrad Spa Retreat | Oct 13-16, 2026 | good score=88->99 claimed=€195 actual=€195.1 — A completely frictionless 1.5-hour drive delivers outstanding, guaranteed family utility through…
 - 👍 2026-10-07 | Bansko Mountain Escape | Nov 6-9, 2026 | good score=87->100 claimed=€122 actual=€122.12 — An easy 2.5-hour drive delivers exceptional, weather-proof family utility via one of Bulgaria's…
-- · 2026-10-07 | Golden Sands Indoor Aquapark | Oct 23-26, 2026 | skip score=35->0 claimed=€75 actual=€1171.63 — A 4-hour drive to a completely dead Black Sea resort in late October heavily limits utility, as…
-- 👍 2026-10-04 | Velingrad, Bulgaria | 2026-11-06 to 2026-11-09 | good score=83->97 claimed=€135 actual=€133.96 — A completely frictionless 1.5-hour drive provides excellent, weather-proof family utility with warm…
-- · 2026-10-04 | Antalya, Turkey | 2026-11-01 to 2026-11-08 | skip score=73->63 claimed=€110 actual=€110 — A solid 7-night coastal escape that offers good indoor amenities and reliable brand quality, though…
 _... and 150 earlier entries_

@@ -1149,48 +1149,51 @@
       "source": "Booking.com (apidojo) live 2026-11-30",
       "updated": "2026-11-30",
       "booking_name": "Akra Antalya"
+    },
+    "luckybanskoaparthotel|2027-01": {
+      "samples": [
+        {
+          "price": 191.96,
+          "date": "2026-12-07",
+          "source": "Booking.com (apidojo) live 2026-12-07"
+        }
+      ],
+      "realistic_price_eur": 191.96,
+      "note": "Verified Lucky Bansko Aparthotel SPA & Relax, 5-star for Jan 17-20, 2027: €191.96/night (€575.87 total, 3 nights), review 9.0. Price corrected from the Stage-1 estimate.",
+      "source": "Booking.com (apidojo) live 2026-12-07",
+      "updated": "2026-12-07",
+      "booking_name": "Lucky Bansko Aparthotel SPA & Relax"
+    },
+    "hotelperelik|2027-01": {
+      "samples": [
+        {
+          "price": 224.22,
+          "date": "2026-12-07",
+          "source": "Booking.com (apidojo) live 2026-12-07"
+        }
+      ],
+      "realistic_price_eur": 224.22,
+      "note": "Verified Perelik Hotel, 5-star for Jan 11-14, 2027: €224.22/night (€672.66 total, 3 nights), review 8.4. Price corrected from the Stage-1 estimate.",
+      "source": "Booking.com (apidojo) live 2026-12-07",
+      "updated": "2026-12-07",
+      "booking_name": "Perelik Hotel"
+    },
+    "addressistanbul|2027-01": {
+      "samples": [
+        {
+          "price": 258.77,
+          "date": "2026-12-07",
+          "source": "Booking.com (apidojo) live 2026-12-07"
+        }
+      ],
+      "realistic_price_eur": 258.77,
+      "note": "Verified Address Istanbul, 5-star for Jan 14-18, 2027: €258.77/night (€1035.09 total, 4 nights), review 9.4. Price corrected from the Stage-1 estimate.",
+      "source": "Booking.com (apidojo) live 2026-12-07",
+      "updated": "2026-12-07",
+      "booking_name": "Address Istanbul"
     }
   },
   "ledger": [
-    {
-      "date": "2026-07-09",
-      "destination": "Hisarya Ultra-Local Thermal Retreat",
-      "window": "Aug 21 - Aug 24, 2026",
-      "type": "hotel",
-      "claimed_price": 118,
-      "verdict": "good",
-      "actual_price": 123,
-      "llm_score": 76,
-      "final_score": 73,
-      "source": "Booking.com / representative market rates for late August 2026",
-      "note": "An ultra-local 45-minute drive eliminates transit friction entirely, providing highly actionable, low-stress relaxation with excellent thermal pools and green parks."
-    },
-    {
-      "date": "2026-07-10",
-      "destination": "Antalya, Turkey",
-      "window": "2026-08-20 to 2026-08-27",
-      "type": "hotel",
-      "claimed_price": 95,
-      "verdict": "skip",
-      "actual_price": 215,
-      "llm_score": 18,
-      "final_score": 0,
-      "source": "Booking.com live search 2026-07-10",
-      "note": "A mere 2-night stay requiring a drive to Sofia followed by an international flight is a logistical disaster for a family with a 4-year-old, completely destroying the resort's utility."
-    },
-    {
-      "date": "2026-07-10",
-      "destination": "Hisarya, Bulgaria",
-      "window": "2026-08-21 to 2026-08-24",
-      "type": "hotel",
-      "claimed_price": 123,
-      "verdict": "skip",
-      "actual_price": 123,
-      "llm_score": 78,
-      "final_score": 54,
-      "source": "booking.com live search 2026-07-10",
-      "note": "An effortless 45-minute drive eliminates transit friction, offering high-value, low-stress relaxation with excellent thermal pools perfectly suited for a short toddler break."
-    },
     {
       "date": "2026-07-10",
       "destination": "Thassos, Greece",
@@ -3751,6 +3754,45 @@
       "final_score": 52,
       "source": "Booking.com (apidojo) live 2026-11-30",
       "note": "Superb 5-star luxury with heated indoor swimming and an entertainment center delivers comfort, though Sofia airport transit and a full 7-night winter stay in an urban cliffside hotel limit toddler…"
+    },
+    {
+      "date": "2026-12-07",
+      "destination": "Bansko, Bulgaria",
+      "window": "Jan 17-20, 2027",
+      "type": "hotel",
+      "claimed_price": 140,
+      "verdict": "skip",
+      "actual_price": 191.96,
+      "llm_score": 84,
+      "final_score": 58,
+      "source": "Booking.com (apidojo) live 2026-12-07",
+      "note": "Bulgaria's benchmark family mountain hotel pairs exceptional heated indoor bio-pools and dedicated toddler amenities with a manageable 2.5-hour drive."
+    },
+    {
+      "date": "2026-12-07",
+      "destination": "Pamporovo, Bulgaria",
+      "window": "Jan 11-14, 2027",
+      "type": "hotel",
+      "claimed_price": 160,
+      "verdict": "skip",
+      "actual_price": 224.22,
+      "llm_score": 72,
+      "final_score": 65,
+      "source": "Booking.com (apidojo) live 2026-12-07",
+      "note": "An effortless 85-minute drive brings direct indoor access to a large heated pool and spa complex, though overall resort polish is solid rather than extraordinary."
+    },
+    {
+      "date": "2026-12-07",
+      "destination": "Istanbul, Turkey",
+      "window": "Jan 14-18, 2027",
+      "type": "hotel",
+      "claimed_price": 195,
+      "verdict": "skip",
+      "actual_price": 258.77,
+      "llm_score": 74,
+      "final_score": 82,
+      "source": "Booking.com (apidojo) live 2026-12-07",
+      "note": "Outstanding 5-star luxury with weatherproof indoor connection to an aquarium and indoor play centers, offset by international border and metropolitan driving friction."
     }
   ],
   "spain_dest": {
